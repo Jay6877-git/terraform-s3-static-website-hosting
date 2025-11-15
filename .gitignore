@@ -1,0 +1,37 @@
+# --- Terraform directories ---
+.terraform/
+.terraform.*
+
+# --- Terraform state files ---
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+crash.*.log
+
+# --- Terraform overrides (rarely committed) ---
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# --- Sensitive variable files (if you ever add them) ---
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+
+# --- CLI local environment files (if any end up here) ---
+.terraform.rc
+terraform.rc
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Editor / IDE junk ---
+.vscode/
+.idea/
+*.iml
+
+# --- Logs ---
+*.log
+
